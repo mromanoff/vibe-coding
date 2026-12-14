@@ -1,6 +1,15 @@
 # Todoist Clone
 
-A modern, full-stack todo application built with Next.js 15, React 19, TypeScript, and Neon Postgres. This project demonstrates best practices for building production-ready web applications with authentication, database management, and comprehensive testing.
+A modern, full-stack todo application built with Next.js 16, React 19, TypeScript, and Neon Postgres. This project demonstrates best practices for building production-ready web applications with authentication, database management, and comprehensive testing.
+
+![Todo dashboard with tags](docs/screenshot-dashboard.png)
+
+<details>
+<summary>Sign-in page</summary>
+
+![Sign-in page](docs/screenshot-signin.png)
+
+</details>
 
 ## Features
 
@@ -17,7 +26,7 @@ A modern, full-stack todo application built with Next.js 15, React 19, TypeScrip
 
 ### Core
 
-- **Framework**: [Next.js 15](https://nextjs.org/) with App Router
+- **Framework**: [Next.js 16](https://nextjs.org/) with App Router
 - **Language**: [TypeScript](https://www.typescriptlang.org/)
 - **React**: [React 19](https://react.dev/)
 
@@ -67,8 +76,8 @@ A modern, full-stack todo application built with Next.js 15, React 19, TypeScrip
 1. **Clone the repository**
 
    ```bash
-   git clone <your-repo-url>
-   cd vibe-coding
+   git clone https://github.com/mromanoff/nextjs-todoist-clone.git
+   cd nextjs-todoist-clone
    ```
 
 2. **Install dependencies**
